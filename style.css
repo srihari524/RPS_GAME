@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: gray;
+    height: 700px;
+}
+.container{
+    text-align: center;
+    background-color: lavenderblush;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 10px 5px 30px rgba(90,12,16,1);
+}
+h1{
+    margin-top: 50px;
+    color: brown;
+}
+.buttons button{
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    background: violet;
+    color: white;
+    font-size: 20px;
+}
+p{
+    font-size: 20px;
+}
+p>strong{
+    color: darkred;
+}
